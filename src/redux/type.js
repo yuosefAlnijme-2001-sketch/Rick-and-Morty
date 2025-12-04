@@ -1,0 +1,2 @@
+export const GET_ALL_CARACTER = "GET_ALL_CARACTER";
+export const GET_ONE_CARACTER = "GET_ONE_CARACTER";
